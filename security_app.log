@@ -1,0 +1,345 @@
+2025-11-05 18:21:09,422 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 18:21:09,422 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 18:21:09,422 [INFO]  * Restarting with stat
+2025-11-05 18:21:09,646 [WARNING]  * Debugger is active!
+2025-11-05 18:21:09,650 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 18:21:37,564 [WARNING] Possible SQL injection detected: admin' OR '1'='1 whatever
+2025-11-05 18:21:37,565 [INFO] {"timestamp": "2025-11-05T17:21:37.564846", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": null, "severity": "WARNING", "details": {"anomaly_type": "SQL_INJECTION", "input": "admin' OR '1'='1 whatever"}}
+2025-11-05 18:21:37,566 [INFO] {"timestamp": "2025-11-05T17:21:37.566210", "event_type": "ANOMALY_DETECTED", "user": "admin' OR '1'='1", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "SQL_INJECTION", "input": "admin' OR '1'='1 whatever"}}
+2025-11-05 18:21:37,572 [INFO] 127.0.0.1 - - [05/Nov/2025 18:21:37] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:26:57,353 [INFO] 127.0.0.1 - - [05/Nov/2025 18:26:57] "GET /login HTTP/1.1" 200 -
+2025-11-05 18:27:17,946 [WARNING] Possible SQL injection detected: username=admin' OR '1'='1 bkabla
+2025-11-05 18:27:17,946 [INFO] {"timestamp": "2025-11-05T17:27:17.946666", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": null, "severity": "WARNING", "details": {"anomaly_type": "SQL_INJECTION", "input": "username=admin' OR '1'='1 bkabla"}}
+2025-11-05 18:27:17,946 [INFO] {"timestamp": "2025-11-05T17:27:17.946875", "event_type": "ANOMALY_DETECTED", "user": "username=admin' OR '1'='1", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "SQL_INJECTION", "input": "username=admin' OR '1'='1 bkabla"}}
+2025-11-05 18:27:17,947 [INFO] 127.0.0.1 - - [05/Nov/2025 18:27:17] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:28:04,085 [INFO] Failed login attempt for <script>alert('xss')</script> (count=1)
+2025-11-05 18:28:04,085 [INFO] {"timestamp": "2025-11-05T17:28:04.085788", "event_type": "LOGIN_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:28:04,085 [INFO] {"timestamp": "2025-11-05T17:28:04.085896", "event_type": "LOGIN_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:28:04,086 [INFO] 127.0.0.1 - - [05/Nov/2025 18:28:04] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:28:17,259 [INFO] Failed login attempt for <script>alert('xss')</script> (count=2)
+2025-11-05 18:28:17,259 [INFO] {"timestamp": "2025-11-05T17:28:17.259634", "event_type": "LOGIN_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:28:17,259 [INFO] {"timestamp": "2025-11-05T17:28:17.259782", "event_type": "LOGIN_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:28:17,260 [INFO] 127.0.0.1 - - [05/Nov/2025 18:28:17] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:29:20,715 [INFO] 127.0.0.1 - - [05/Nov/2025 18:29:20] "[33mGET /users HTTP/1.1[0m" 404 -
+2025-11-05 18:29:59,810 [INFO] Failed login attempt for bob (count=1)
+2025-11-05 18:29:59,810 [INFO] {"timestamp": "2025-11-05T17:29:59.810580", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,810 [INFO] {"timestamp": "2025-11-05T17:29:59.810623", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,810 [INFO] 127.0.0.1 - - [05/Nov/2025 18:29:59] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:29:59,875 [INFO] Failed login attempt for bob (count=2)
+2025-11-05 18:29:59,875 [INFO] {"timestamp": "2025-11-05T17:29:59.875979", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,876 [INFO] {"timestamp": "2025-11-05T17:29:59.876015", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,876 [INFO] 127.0.0.1 - - [05/Nov/2025 18:29:59] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:29:59,941 [INFO] Failed login attempt for bob (count=3)
+2025-11-05 18:29:59,941 [INFO] {"timestamp": "2025-11-05T17:29:59.941251", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,941 [INFO] {"timestamp": "2025-11-05T17:29:59.941279", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:29:59,941 [INFO] 127.0.0.1 - - [05/Nov/2025 18:29:59] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,006 [INFO] Failed login attempt for bob (count=4)
+2025-11-05 18:30:00,006 [INFO] {"timestamp": "2025-11-05T17:30:00.006457", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,006 [INFO] {"timestamp": "2025-11-05T17:30:00.006491", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,006 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,073 [WARNING] Account locked: bob until 2025-11-05T17:45:00.073130
+2025-11-05 18:30:00,073 [INFO] {"timestamp": "2025-11-05T17:30:00.073227", "event_type": "ANOMALY_DETECTED", "user": "bob", "ip_address": null, "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT", "locked_until": "2025-11-05T17:45:00.073130"}}
+2025-11-05 18:30:00,073 [INFO] Failed login attempt for bob (count=5)
+2025-11-05 18:30:00,073 [INFO] {"timestamp": "2025-11-05T17:30:00.073273", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,073 [INFO] {"timestamp": "2025-11-05T17:30:00.073290", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,073 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,093 [WARNING] Login attempt while locked: bob
+2025-11-05 18:30:00,093 [INFO] {"timestamp": "2025-11-05T17:30:00.093063", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,093 [INFO] {"timestamp": "2025-11-05T17:30:00.093091", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,093 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,104 [WARNING] Login attempt while locked: bob
+2025-11-05 18:30:00,104 [INFO] {"timestamp": "2025-11-05T17:30:00.104360", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,104 [INFO] {"timestamp": "2025-11-05T17:30:00.104396", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,104 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,113 [WARNING] Login attempt while locked: bob
+2025-11-05 18:30:00,113 [INFO] {"timestamp": "2025-11-05T17:30:00.113573", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,113 [INFO] {"timestamp": "2025-11-05T17:30:00.113598", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,113 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,122 [WARNING] Login attempt while locked: bob
+2025-11-05 18:30:00,122 [INFO] {"timestamp": "2025-11-05T17:30:00.122299", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,122 [INFO] {"timestamp": "2025-11-05T17:30:00.122324", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,122 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 18:30:00,130 [WARNING] Login attempt while locked: bob
+2025-11-05 18:30:00,130 [INFO] {"timestamp": "2025-11-05T17:30:00.130107", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,130 [INFO] {"timestamp": "2025-11-05T17:30:00.130134", "event_type": "LOGIN_ATTEMPT", "user": "bob", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 18:30:00,130 [INFO] 127.0.0.1 - - [05/Nov/2025 18:30:00] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:34:22,457 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 19:34:22,482 [INFO]  * Restarting with stat
+2025-11-05 19:34:22,757 [INFO] __main__: Application Flask de sécurité démarrée
+2025-11-05 19:34:22,779 [WARNING] werkzeug:  * Debugger is active!
+2025-11-05 19:34:22,784 [INFO] werkzeug:  * Debugger PIN: 706-741-994
+2025-11-05 19:34:26,191 [INFO] __main__: Application Flask de sécurité démarrée
+2025-11-05 19:43:26,905 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 19:43:26,905 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 19:43:26,905 [INFO]  * Restarting with stat
+2025-11-05 19:43:27,127 [WARNING]  * Debugger is active!
+2025-11-05 19:43:27,132 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:43:45,797 [INFO] Failed login attempt for <script>alert('xss')</script> (count=1)
+2025-11-05 19:43:45,797 [INFO] {"timestamp": "2025-11-05T18:43:45.797474", "event_type": "LOGIN_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:43:45,803 [INFO] 127.0.0.1 - - [05/Nov/2025 19:43:45] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:43:46,864 [INFO] 127.0.0.1 - - [05/Nov/2025 19:43:46] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,590 [INFO] Failed login attempt for hacker (count=1)
+2025-11-05 19:44:13,591 [INFO] {"timestamp": "2025-11-05T18:44:13.591442", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,592 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,606 [INFO] Failed login attempt for hacker (count=2)
+2025-11-05 19:44:13,606 [INFO] {"timestamp": "2025-11-05T18:44:13.606477", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,607 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,618 [INFO] Failed login attempt for hacker (count=3)
+2025-11-05 19:44:13,618 [INFO] {"timestamp": "2025-11-05T18:44:13.618637", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,619 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,629 [INFO] Failed login attempt for hacker (count=4)
+2025-11-05 19:44:13,629 [INFO] {"timestamp": "2025-11-05T18:44:13.629643", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,630 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,642 [WARNING] Account locked: hacker until 2025-11-05T18:59:13.642044
+2025-11-05 19:44:13,642 [INFO] {"timestamp": "2025-11-05T18:44:13.642400", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT", "locked_until": "2025-11-05T18:59:13.642044"}}
+2025-11-05 19:44:13,642 [INFO] Failed login attempt for hacker (count=5)
+2025-11-05 19:44:13,642 [INFO] {"timestamp": "2025-11-05T18:44:13.642633", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,643 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,653 [WARNING] Login attempt while locked: hacker
+2025-11-05 19:44:13,653 [INFO] {"timestamp": "2025-11-05T18:44:13.653268", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,653 [INFO] {"timestamp": "2025-11-05T18:44:13.653385", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT"}}
+2025-11-05 19:44:13,654 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,662 [WARNING] Login attempt while locked: hacker
+2025-11-05 19:44:13,663 [INFO] {"timestamp": "2025-11-05T18:44:13.662989", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,663 [INFO] {"timestamp": "2025-11-05T18:44:13.663132", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT"}}
+2025-11-05 19:44:13,663 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,671 [WARNING] Login attempt while locked: hacker
+2025-11-05 19:44:13,671 [INFO] {"timestamp": "2025-11-05T18:44:13.671496", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,671 [INFO] {"timestamp": "2025-11-05T18:44:13.671655", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT"}}
+2025-11-05 19:44:13,672 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,680 [WARNING] Login attempt while locked: hacker
+2025-11-05 19:44:13,680 [INFO] {"timestamp": "2025-11-05T18:44:13.680497", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,680 [INFO] {"timestamp": "2025-11-05T18:44:13.680589", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT"}}
+2025-11-05 19:44:13,681 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:44:13,688 [WARNING] Login attempt while locked: hacker
+2025-11-05 19:44:13,688 [INFO] {"timestamp": "2025-11-05T18:44:13.688197", "event_type": "LOGIN_ATTEMPT", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:44:13,688 [INFO] {"timestamp": "2025-11-05T18:44:13.688407", "event_type": "ANOMALY_DETECTED", "user": "hacker", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "BRUTE_FORCE_LOCKOUT"}}
+2025-11-05 19:44:13,688 [INFO] 127.0.0.1 - - [05/Nov/2025 19:44:13] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:47:07,571 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/authentication.py', reloading
+2025-11-05 19:47:07,597 [INFO]  * Restarting with stat
+2025-11-05 19:47:07,870 [WARNING]  * Debugger is active!
+2025-11-05 19:47:07,876 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:49:04,551 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/authentication.py', reloading
+2025-11-05 19:49:04,564 [INFO]  * Restarting with stat
+2025-11-05 19:49:04,833 [WARNING]  * Debugger is active!
+2025-11-05 19:49:04,838 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:49:08,786 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 19:49:08,787 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 19:49:08,787 [INFO]  * Restarting with stat
+2025-11-05 19:49:09,000 [WARNING]  * Debugger is active!
+2025-11-05 19:49:09,003 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:49:15,484 [INFO] Session created for yoann session_id=KFaomiL4yhIqpOnuxR7DOq1RmFAEaoD1IOAoUJQLc3M
+2025-11-05 19:49:15,484 [INFO] Successful login for yoann from client
+2025-11-05 19:49:15,484 [INFO] {"timestamp": "2025-11-05T18:49:15.484613", "event_type": "LOGIN_ATTEMPT", "user": "yoann", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 19:49:15,485 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:15] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 19:49:15,490 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:15] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:49:18,731 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:18] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:49:19,874 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:19] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:49:22,859 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:22] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-05 19:49:22,862 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:22] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:49:28,640 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:28] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:49:33,687 [INFO] 127.0.0.1 - - [05/Nov/2025 19:49:33] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:51:45,168 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 19:51:45,168 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 19:51:45,169 [INFO]  * Restarting with stat
+2025-11-05 19:51:45,392 [WARNING]  * Debugger is active!
+2025-11-05 19:51:45,397 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:51:50,126 [INFO] 127.0.0.1 - - [05/Nov/2025 19:51:50] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-05 19:51:50,134 [INFO] 127.0.0.1 - - [05/Nov/2025 19:51:50] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:51:52,545 [INFO] 127.0.0.1 - - [05/Nov/2025 19:51:52] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-05 19:51:52,548 [INFO] 127.0.0.1 - - [05/Nov/2025 19:51:52] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:51:58,772 [INFO] Failed login attempt for yoyo (count=1)
+2025-11-05 19:51:58,772 [INFO] {"timestamp": "2025-11-05T18:51:58.772631", "event_type": "LOGIN_ATTEMPT", "user": "yoyo", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:51:58,773 [INFO] 127.0.0.1 - - [05/Nov/2025 19:51:58] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:52:02,481 [INFO] Session created for yoann session_id=avdjvKy1fR75b5QH4B4D_mNx5ydzRtW4nyWWVv_tmds
+2025-11-05 19:52:02,481 [INFO] Successful login for yoann from client
+2025-11-05 19:52:02,481 [INFO] {"timestamp": "2025-11-05T18:52:02.481401", "event_type": "LOGIN_ATTEMPT", "user": "yoann", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 19:52:02,481 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:02] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 19:52:02,487 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:02] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:52:19,129 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:19] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:52:21,718 [INFO] Session destroyed for yoann session_id=avdjvKy1fR75b5QH4B4D_mNx5ydzRtW4nyWWVv_tmds
+2025-11-05 19:52:21,718 [INFO] {"timestamp": "2025-11-05T18:52:21.718717", "event_type": "LOGOUT", "user": "yoann", "ip_address": "127.0.0.1", "severity": "INFO", "details": {}}
+2025-11-05 19:52:21,719 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:21] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-05 19:52:21,728 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:21] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:52:24,158 [INFO] 127.0.0.1 - - [05/Nov/2025 19:52:24] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:54:29,064 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/authorization.py', reloading
+2025-11-05 19:54:29,098 [INFO]  * Restarting with stat
+2025-11-05 19:54:29,374 [WARNING]  * Debugger is active!
+2025-11-05 19:54:29,378 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:56:52,841 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 19:56:52,867 [INFO]  * Restarting with stat
+2025-11-05 19:56:53,144 [WARNING]  * Debugger is active!
+2025-11-05 19:56:53,153 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:57:09,324 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:09] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:57:18,710 [INFO] Session created for admin session_id=o2BOahbbXQYIsPbLxvlpCctV631r82yWqvluikeIAFs
+2025-11-05 19:57:18,711 [INFO] Successful login for admin from client
+2025-11-05 19:57:18,711 [INFO] {"timestamp": "2025-11-05T18:57:18.711045", "event_type": "LOGIN_ATTEMPT", "user": "admin", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 19:57:18,711 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:18] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 19:57:18,716 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:18] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:57:22,797 [INFO] Session destroyed for admin session_id=o2BOahbbXQYIsPbLxvlpCctV631r82yWqvluikeIAFs
+2025-11-05 19:57:22,798 [INFO] {"timestamp": "2025-11-05T18:57:22.798292", "event_type": "LOGOUT", "user": "admin", "ip_address": "127.0.0.1", "severity": "INFO", "details": {}}
+2025-11-05 19:57:22,799 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:22] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-05 19:57:22,803 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:22] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:57:26,924 [INFO] Failed login attempt for biloute (count=1)
+2025-11-05 19:57:26,925 [INFO] {"timestamp": "2025-11-05T18:57:26.925147", "event_type": "LOGIN_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:57:26,925 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:26] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:57:31,209 [INFO] Failed login attempt for biloute (count=2)
+2025-11-05 19:57:31,209 [INFO] {"timestamp": "2025-11-05T18:57:31.209702", "event_type": "LOGIN_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"success": false}}
+2025-11-05 19:57:31,210 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:31] "POST /login HTTP/1.1" 200 -
+2025-11-05 19:57:32,653 [INFO] 127.0.0.1 - - [05/Nov/2025 19:57:32] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:57:38,572 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 19:57:38,606 [INFO]  * Restarting with stat
+2025-11-05 19:57:38,877 [WARNING]  * Debugger is active!
+2025-11-05 19:57:38,881 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:58:00,458 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/authorization.py', reloading
+2025-11-05 19:58:00,494 [INFO]  * Restarting with stat
+2025-11-05 19:58:00,762 [WARNING]  * Debugger is active!
+2025-11-05 19:58:00,768 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 19:58:46,965 [INFO] Session created for admin session_id=v6nI3qGSy1RNuTPHwBOUoyf08fkeQTiRObo_8vVUlRk
+2025-11-05 19:58:46,966 [INFO] Successful login for admin from client
+2025-11-05 19:58:46,966 [INFO] {"timestamp": "2025-11-05T18:58:46.966481", "event_type": "LOGIN_ATTEMPT", "user": "admin", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 19:58:46,966 [INFO] 127.0.0.1 - - [05/Nov/2025 19:58:46] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 19:58:46,972 [INFO] 127.0.0.1 - - [05/Nov/2025 19:58:46] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 19:58:51,304 [INFO] Authorization check: user=admin role=Admin action=admin resource=admin_panel result=ALLOW
+2025-11-05 19:58:51,304 [INFO] 127.0.0.1 - - [05/Nov/2025 19:58:51] "GET /admin HTTP/1.1" 200 -
+2025-11-05 19:58:57,911 [INFO] Session destroyed for admin session_id=v6nI3qGSy1RNuTPHwBOUoyf08fkeQTiRObo_8vVUlRk
+2025-11-05 19:58:57,912 [INFO] {"timestamp": "2025-11-05T18:58:57.912053", "event_type": "LOGOUT", "user": "admin", "ip_address": "127.0.0.1", "severity": "INFO", "details": {}}
+2025-11-05 19:58:57,912 [INFO] 127.0.0.1 - - [05/Nov/2025 19:58:57] "[32mGET /logout HTTP/1.1[0m" 302 -
+2025-11-05 19:58:57,920 [INFO] 127.0.0.1 - - [05/Nov/2025 19:58:57] "GET /login HTTP/1.1" 200 -
+2025-11-05 19:59:25,307 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 19:59:25,322 [INFO]  * Restarting with stat
+2025-11-05 19:59:25,593 [WARNING]  * Debugger is active!
+2025-11-05 19:59:25,598 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:02:05,121 [INFO] Session created for admin session_id=QjyK40B53GjEjPlg1ezJHeDZEKgELtk6r_hE3oQsKvU
+2025-11-05 20:02:05,122 [INFO] Successful login for admin from client
+2025-11-05 20:02:05,122 [INFO] {"timestamp": "2025-11-05T19:02:05.122184", "event_type": "LOGIN_ATTEMPT", "user": "admin", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 20:02:05,122 [INFO] 127.0.0.1 - - [05/Nov/2025 20:02:05] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 20:02:05,129 [INFO] 127.0.0.1 - - [05/Nov/2025 20:02:05] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 20:02:09,814 [INFO] 127.0.0.1 - - [05/Nov/2025 20:02:09] "[31m[1mGET /api/users HTTP/1.1[0m" 405 -
+2025-11-05 20:02:23,293 [INFO] 127.0.0.1 - - [05/Nov/2025 20:02:23] "[33mGET /register HTTP/1.1[0m" 404 -
+2025-11-05 20:02:45,855 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:02:45,885 [INFO]  * Restarting with stat
+2025-11-05 20:03:30,173 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 20:03:30,174 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 20:03:30,174 [INFO]  * Restarting with stat
+2025-11-05 20:03:30,391 [WARNING]  * Debugger is active!
+2025-11-05 20:03:30,395 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:03:55,378 [INFO] [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-11-05 20:03:55,380 [INFO] [33mPress CTRL+C to quit[0m
+2025-11-05 20:03:55,381 [INFO]  * Restarting with stat
+2025-11-05 20:03:55,599 [WARNING]  * Debugger is active!
+2025-11-05 20:03:55,603 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:06:46,284 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:06:46,320 [INFO]  * Restarting with stat
+2025-11-05 20:06:46,594 [WARNING]  * Debugger is active!
+2025-11-05 20:06:46,599 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:06:59,000 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:06:59,030 [INFO]  * Restarting with stat
+2025-11-05 20:06:59,289 [WARNING]  * Debugger is active!
+2025-11-05 20:06:59,294 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:07:05,836 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:05] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:07:09,280 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:09] "[32mGET /register HTTP/1.1[0m" 302 -
+2025-11-05 20:07:09,284 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:09] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:07:29,137 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:07:29,169 [INFO]  * Restarting with stat
+2025-11-05 20:07:29,434 [WARNING]  * Debugger is active!
+2025-11-05 20:07:29,439 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:07:31,725 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:31] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:07:34,543 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:34] "[32mGET / HTTP/1.1[0m" 302 -
+2025-11-05 20:07:34,546 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:34] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:07:35,625 [INFO] 127.0.0.1 - - [05/Nov/2025 20:07:35] "GET /register HTTP/1.1" 200 -
+2025-11-05 20:08:30,025 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:08:30,047 [INFO]  * Restarting with stat
+2025-11-05 20:08:30,326 [WARNING]  * Debugger is active!
+2025-11-05 20:08:30,332 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:08:38,892 [WARNING] Password does not meet policy.
+2025-11-05 20:08:38,894 [INFO] {"timestamp": "2025-11-05T19:08:38.893203", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_PASSWORD"}}
+2025-11-05 20:08:38,894 [INFO] {"timestamp": "2025-11-05T19:08:38.894608", "event_type": "REGISTER_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"errors": ["Mot de passe invalide."], "sanitized_username": "biloute", "sanitized_email": "biloute@gmail.com"}}
+2025-11-05 20:08:38,900 [INFO] 127.0.0.1 - - [05/Nov/2025 20:08:38] "POST /register HTTP/1.1" 200 -
+2025-11-05 20:08:45,067 [WARNING] Password does not meet policy.
+2025-11-05 20:08:45,067 [INFO] {"timestamp": "2025-11-05T19:08:45.067801", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_PASSWORD"}}
+2025-11-05 20:08:45,067 [INFO] {"timestamp": "2025-11-05T19:08:45.067951", "event_type": "REGISTER_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"errors": ["Mot de passe invalide."], "sanitized_username": "biloute", "sanitized_email": "biloute@gmail.com"}}
+2025-11-05 20:08:45,068 [INFO] 127.0.0.1 - - [05/Nov/2025 20:08:45] "POST /register HTTP/1.1" 200 -
+2025-11-05 20:09:09,734 [INFO] {"timestamp": "2025-11-05T19:09:09.734111", "event_type": "REGISTER_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"errors": [], "sanitized_username": "biloute", "sanitized_email": "biloute@gmail.com"}}
+2025-11-05 20:09:09,825 [INFO] {"timestamp": "2025-11-05T19:09:09.825188", "event_type": "PERMISSION_CHANGE", "user": "biloute", "ip_address": null, "severity": "INFO", "details": {"changed_by": "system", "permission": "create_user", "action": "grant"}}
+2025-11-05 20:09:09,825 [INFO] 127.0.0.1 - - [05/Nov/2025 20:09:09] "[32mPOST /register HTTP/1.1[0m" 302 -
+2025-11-05 20:09:09,828 [INFO] 127.0.0.1 - - [05/Nov/2025 20:09:09] "[32mGET /dashboard HTTP/1.1[0m" 302 -
+2025-11-05 20:09:09,832 [INFO] 127.0.0.1 - - [05/Nov/2025 20:09:09] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:09:15,165 [INFO] 127.0.0.1 - - [05/Nov/2025 20:09:15] "GET /register HTTP/1.1" 200 -
+2025-11-05 20:09:51,586 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:09:51,616 [INFO]  * Restarting with stat
+2025-11-05 20:09:51,892 [WARNING]  * Debugger is active!
+2025-11-05 20:09:51,897 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:10:07,340 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:10:07,369 [INFO]  * Restarting with stat
+2025-11-05 20:10:07,635 [WARNING]  * Debugger is active!
+2025-11-05 20:10:07,639 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:10:17,912 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:10:17,934 [INFO]  * Restarting with stat
+2025-11-05 20:10:18,160 [WARNING]  * Debugger is active!
+2025-11-05 20:10:18,164 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:10:31,574 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:10:31,602 [INFO]  * Restarting with stat
+2025-11-05 20:10:31,837 [WARNING]  * Debugger is active!
+2025-11-05 20:10:31,842 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:10:52,333 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:10:52,367 [INFO]  * Restarting with stat
+2025-11-05 20:10:52,643 [WARNING]  * Debugger is active!
+2025-11-05 20:10:52,647 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:13:58,171 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:13:58,187 [INFO]  * Restarting with stat
+2025-11-05 20:13:58,460 [WARNING]  * Debugger is active!
+2025-11-05 20:13:58,465 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:14:47,929 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/audit.py', reloading
+2025-11-05 20:14:47,956 [INFO]  * Restarting with stat
+2025-11-05 20:14:48,233 [WARNING]  * Debugger is active!
+2025-11-05 20:14:48,238 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:15:52,921 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:15:52,940 [INFO]  * Restarting with stat
+2025-11-05 20:15:53,211 [WARNING]  * Debugger is active!
+2025-11-05 20:15:53,217 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:17:50,254 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/audit.py', reloading
+2025-11-05 20:17:50,287 [INFO]  * Restarting with stat
+2025-11-05 20:17:50,564 [WARNING]  * Debugger is active!
+2025-11-05 20:17:50,569 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:21:35,060 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/security/validation.py', reloading
+2025-11-05 20:21:35,087 [INFO]  * Restarting with stat
+2025-11-05 20:21:35,360 [WARNING]  * Debugger is active!
+2025-11-05 20:21:35,366 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:21:49,958 [WARNING] Mdp ne répond pas aux critères.
+2025-11-05 20:21:49,959 [INFO] {"timestamp": "2025-11-05T19:21:49.958805", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_PASSWORD"}}
+2025-11-05 20:21:49,959 [WARNING] Email invalide: biloute
+2025-11-05 20:21:49,960 [INFO] {"timestamp": "2025-11-05T19:21:49.959967", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_EMAIL", "value": "biloute"}}
+2025-11-05 20:21:49,960 [INFO] {"timestamp": "2025-11-05T19:21:49.960108", "event_type": "REGISTER_ATTEMPT", "user": "biloute", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"errors": ["Mot de passe : min 8 caract\u00e8res, 1 majuscule, 1 minuscule, 1 chiffre, 1 caract\u00e8re sp\u00e9cial", "Email n'est pas un format d'email."], "sanitized_username": "biloute", "sanitized_email": "biloute"}}
+2025-11-05 20:21:49,966 [INFO] 127.0.0.1 - - [05/Nov/2025 20:21:49] "POST /register HTTP/1.1" 200 -
+2025-11-05 20:30:13,478 [INFO]  * Detected change in '/Users/yoanngimenez/WebDev/tp_python_security_patterns/security_app/app.py', reloading
+2025-11-05 20:30:13,508 [INFO]  * Restarting with stat
+2025-11-05 20:30:13,788 [WARNING]  * Debugger is active!
+2025-11-05 20:30:13,793 [INFO]  * Debugger PIN: 706-741-994
+2025-11-05 20:43:25,614 [INFO] 127.0.0.1 - - [05/Nov/2025 20:43:25] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:43:28,456 [INFO] 127.0.0.1 - - [05/Nov/2025 20:43:28] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-11-05 20:43:28,460 [INFO] 127.0.0.1 - - [05/Nov/2025 20:43:28] "GET /login HTTP/1.1" 200 -
+2025-11-05 20:44:40,264 [INFO] Session created for editor session_id=gE7vzKu_-aO0SaLTRxWpEb7jhXA_uZwrGK_AH8uGcDM
+2025-11-05 20:44:40,266 [INFO] Successful login for editor from client
+2025-11-05 20:44:40,266 [INFO] {"timestamp": "2025-11-05T19:44:40.266033", "event_type": "LOGIN_ATTEMPT", "user": "editor", "ip_address": "127.0.0.1", "severity": "INFO", "details": {"success": true}}
+2025-11-05 20:44:40,266 [INFO] 127.0.0.1 - - [05/Nov/2025 20:44:40] "[32mPOST /login HTTP/1.1[0m" 302 -
+2025-11-05 20:44:40,270 [INFO] 127.0.0.1 - - [05/Nov/2025 20:44:40] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 20:44:49,496 [INFO] Vérif d'autorisation: user=editor role=Editor action=admin resource=admin_panel result=DENY
+2025-11-05 20:44:49,497 [INFO] {"timestamp": "2025-11-05T19:44:49.497028", "event_type": "UNAUTHORIZED_ACCESS", "user": "editor", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"resource": "admin_panel", "action": "admin"}}
+2025-11-05 20:44:49,497 [INFO] 127.0.0.1 - - [05/Nov/2025 20:44:49] "[32mGET /admin HTTP/1.1[0m" 302 -
+2025-11-05 20:44:49,498 [INFO] 127.0.0.1 - - [05/Nov/2025 20:44:49] "GET /dashboard HTTP/1.1" 200 -
+2025-11-05 20:47:18,816 [INFO] 127.0.0.1 - - [05/Nov/2025 20:47:18] "GET /register HTTP/1.1" 200 -
+2025-11-05 20:47:38,682 [WARNING] Utilisateur invalide: <script>alert('xss')</script>
+2025-11-05 20:47:38,683 [INFO] {"timestamp": "2025-11-05T19:47:38.683240", "event_type": "ANOMALY_DETECTED", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_USERNAME", "value": "<script>alert('xss')</script>"}}
+2025-11-05 20:47:38,683 [WARNING] Mdp ne répond pas aux critères.
+2025-11-05 20:47:38,683 [INFO] {"timestamp": "2025-11-05T19:47:38.683482", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "INVALID_PASSWORD"}}
+2025-11-05 20:47:38,683 [INFO] Input clean
+2025-11-05 20:47:38,683 [INFO] {"timestamp": "2025-11-05T19:47:38.683615", "event_type": "ANOMALY_DETECTED", "user": "unknown", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"anomaly_type": "XSS_SANITIZED", "original": "<script>alert('xss')</script>"}}
+2025-11-05 20:47:38,683 [INFO] {"timestamp": "2025-11-05T19:47:38.683665", "event_type": "REGISTER_ATTEMPT", "user": "<script>alert('xss')</script>", "ip_address": "127.0.0.1", "severity": "WARNING", "details": {"errors": ["Nom d'utilisateur : 3-20 caract\u00e8res alphanum\u00e9riques", "Mot de passe : min 8 caract\u00e8res, 1 majuscule, 1 minuscule, 1 chiffre, 1 caract\u00e8re sp\u00e9cial"], "sanitized_username": "&lt;script&gt;alert(&#x27;xss&#x27;)&lt;/script&gt;", "sanitized_email": "hacker@gmail.com"}}
+2025-11-05 20:47:38,684 [INFO] 127.0.0.1 - - [05/Nov/2025 20:47:38] "POST /register HTTP/1.1" 200 -
